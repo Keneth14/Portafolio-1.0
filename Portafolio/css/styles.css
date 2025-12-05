@@ -1,0 +1,230 @@
+/* ===========================
+   GENERAL
+=========================== */
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+/* ===========================
+   HERO / INICIO
+=========================== */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at top left, #0011ff, #000000 60%);
+    animation: pulse 6s infinite alternate;
+}
+
+@keyframes pulse {
+    0% { filter: brightness(1); }
+    100% { filter: brightness(1.5); }
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.hero p {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+    padding: 0.8rem 1rem;
+}
+
+.nav-link {
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #00ff88 !important;
+}
+
+/* ===========================
+   SECCIONES
+=========================== */
+section {
+    padding: 4rem 1rem;
+}
+
+section h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+section p {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+}
+
+/* ===========================
+   SOBRE MÍ
+=========================== */
+#sobre-mi p {
+    line-height: 1.6;
+}
+
+/* ===========================
+   TECNOLOGÍAS
+=========================== */
+.tech-logo {
+    aspect-ratio: 1/1; /* Mantiene proporción cuadrada/circular */
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 120px;
+    margin: 0 auto;
+}
+
+.tech-logo i {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+}
+
+.tech-logo div {
+    font-size: clamp(0.7rem, 1.5vw, 0.9rem);
+    margin-top: 0.5rem;
+}
+
+.tech-logo:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 255, 150, 0.4);
+}
+
+/* ===========================
+   CERTIFICACIONES
+=========================== */
+.cert-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0, 255, 150, 0.3);
+}
+
+.cert-img {
+    transition: transform 0.4s ease;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.cert-card:hover .cert-img {
+    transform: scale(1.08);
+}
+
+/* ===========================
+   PROYECTOS
+=========================== */
+#proyectos .card {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#proyectos .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 150, 0.3);
+}
+
+/* ===========================
+   CONTACTO / FORMULARIO
+=========================== */
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 0.5rem;
+    transition: border 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #00ff88;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer p {
+    margin: 0;
+    font-size: clamp(0.8rem, 1.5vw, 1rem);
+}
+
+/* ===========================
+   RESPONSIVE GENERAL
+=========================== */
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding: 6rem 1rem;
+    }
+
+    .tech-logo {
+        max-width: 90px;
+    }
+
+    .tech-logo i {
+        font-size: 2rem;
+    }
+
+    .tech-logo div {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .tech-logo {
+        max-width: 70px;
+        padding: 0.5rem;
+    }
+
+    .tech-logo i {
+        font-size: 1.5rem;
+    }
+
+    .tech-logo div {
+        font-size: 0.65rem;
+    }
+
+    form input,
+    form textarea {
+        padding: 0.4rem;
+    }
+}
